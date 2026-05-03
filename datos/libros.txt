@@ -1,0 +1,2 @@
+1984;isbn2;George Orwell,Ronaldinho;45.31;49
+El poder del ahora;isbn1;rick;34.56;33
