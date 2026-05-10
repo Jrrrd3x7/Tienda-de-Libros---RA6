@@ -145,7 +145,7 @@ public class VentanaActualizar extends javax.swing.JDialog {
             double precio = Double.parseDouble(precioTxt);
             int cantidad = Integer.parseInt(cantidadTxt);
 
-            if (cantidad < 0) {
+            if (cantidad <= 0) {
                 JOptionPane.showMessageDialog(null, "Cantidad incorrecta");
                 return;
             }

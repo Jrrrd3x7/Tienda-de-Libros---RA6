@@ -124,7 +124,7 @@ public class VentanaPrincipal extends javax.swing.JFrame {
     }//GEN-LAST:event_eLibroActionPerformed
 
     private void formWindowClosing(java.awt.event.WindowEvent evt) {//GEN-FIRST:event_formWindowClosing
-        Libreria.guardar();
+        libreria.guardar();
     }//GEN-LAST:event_formWindowClosing
 
     /**
